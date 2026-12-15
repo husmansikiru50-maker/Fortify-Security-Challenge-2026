@@ -1,0 +1,13 @@
+# Local captures and potentially sensitive files
+*.har
+*.pcap
+*.pcapng
+.env
+.env.*
+*.log
+cookies.txt
+*.pem
+*.key
+*.p12
+.DS_Store
+Thumbs.db
